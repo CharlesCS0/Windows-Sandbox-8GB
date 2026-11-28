@@ -35,6 +35,8 @@ Windows-Sandbox-8GB-Offline.wsb
 
 # Links
 
+My personal guide - https://github.com/CharlesCS0/Windows-Sandbox-Guide/tree/main
+
 Microsoft - System Requirements - https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-install
 
 Microsoft - Enable/Disable/change features - https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file
